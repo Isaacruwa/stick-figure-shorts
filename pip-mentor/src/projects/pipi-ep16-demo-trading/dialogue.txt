@@ -1,0 +1,23 @@
+# WHO|text|options (pause= rate= pitch=)
+GRANDMA|Pipi! Why are you smiling like someone has paid your dowry?|rate=+32%
+PIPI|Grandma! I've made $500 today!|rate=+24%
+GRANDMA|What?! From where? Did you finally get a job?|rate=+32%
+PIPI|No, Grandma! Forex! I've finally mastered trading!|rate=+24%
+DEVIL|That's my boy! Now deposit $1,000 and make $5,000 tomorrow!|rate=+22%
+ANGEL|Wait, Pipi. Are you trading a live account?|rate=+24%
+PIPI|Well... not exactly.|rate=+24%
+GURU|Pipi, let me see your account.|rate=+16%
+PIPI|Look, Guru! Five hundred dollars profit!|rate=+24%
+GURU|Pipi... this is a demo account.|rate=+16%
+GRANDMA|Demo?! So you've been celebrating with imaginary money?!|rate=+32%
+PIPI|But Grandma, the strategy works!|rate=+24%
+DEVIL|Exactly! If he can make $500 on demo, imagine what he'll make with real money!|rate=+22%
+ANGEL|Demo trading is useful for practice, but live trading involves real financial risk and different emotions.|rate=+24%
+GURU|First prove you can follow your strategy consistently. Don't rush into live trading just because of one profitable day.|rate=+16%
+GRANDMA|This boy is so broke even his profits are living in a simulation!|rate=+32%
+PIPI|So Grandma, you're saying my $500 isn't real?|rate=+24%
+GRANDMA|Unless you can withdraw it and buy me groceries, keep quiet!|rate=+32%
+DEVIL|Pipi, just deposit! Don't let these people kill your dreams!|rate=+22%
+ANGEL|Patience, Pipi. Build your skills first.|rate=+24%
+PIPI|Okay! I'll keep practicing.|rate=+24%
+GRANDMA|Good! Now practice washing those dishes. That's the only account with guaranteed returns in this house!|rate=+32%
