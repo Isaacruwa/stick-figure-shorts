@@ -1,0 +1,21 @@
+# WHO|text|options (pause= rate= pitch=)
+GRANDMA|Pipi! What are you writing?|rate=+34%
+PIPI|Grandma, I'm planning my comeback. I'm going to recover everything I lost!|rate=+26%
+GRANDMA|Comeback?! Even Jesus took three days. You want your money back in three minutes?!|pause=0.35|rate=+34%
+DEVIL|That's the spirit, Pipi! Forget all that risk management nonsense. Open a trade with a huge lot size. Fortune favors the brave!|rate=+24%
+ANGEL|No, Pipi! Fortune favors the prepared. You need a proper strategy, discipline and a trading plan.|rate=+26%
+PIPI|But Angel, what if I miss the big move?|rate=+26%
+GRANDMA|Miss the big move?! You can't even find your own socks! Now you want to find market opportunities?!|rate=+34%
+DEVIL|Grandma, you're destroying his confidence!|rate=+24%
+GRANDMA|Confidence?! This boy has more confidence than money. His account balance is crying, but his ego is driving a Mercedes!|pause=0.9|rate=+34%
+GURU|Pipi, show me your trading journal.|rate=+18%
+PIPI|I don't have one, Guru. I trade based on what I feel.|rate=+26%
+GURU|So you use emotions instead of a trading plan?|rate=+18%
+GRANDMA|Exactly! This boy trades like he's choosing a wife from a beauty contest!|rate=+34%
+GURU|Without a journal, how will you identify your mistakes and improve?|rate=+18%
+DEVIL|Forget the journal! Pipi, the market is moving! Enter now before it's too late!|rate=+24%
+ANGEL|Don't rush. There will always be another opportunity.|rate=+26%
+PIPI|You're right, Angel. Today, I'll wait for my setup.|rate=+26%
+GRANDMA|Hallelujah! Finally, this boy has learned something! Maybe there's still hope for our family!|rate=+34%
+GURU|Remember, Pipi. The goal isn't to recover your losses quickly. It's to become a consistently disciplined trader.|rate=+18%
+GRANDMA|And please become consistently employed too. Forex is not paying this household's electricity bill!|rate=+34%
