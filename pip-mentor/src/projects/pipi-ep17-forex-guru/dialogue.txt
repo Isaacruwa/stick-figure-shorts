@@ -1,0 +1,18 @@
+# WHO|text|options (pause= rate= pitch=)
+PIPI|Welcome, traders! Today I'm teaching you how to make $1,000 daily from forex!|rate=+24%
+GRANDMA|Pipi?! Since when did you become a teacher?|rate=+32%
+PIPI|Grandma, I'm now a professional trader. People need to learn from me!|rate=+24%
+GRANDMA|Professional?! Yesterday you were asking me for money to buy bread!|rate=+32%
+PIPI|That was yesterday, Grandma. Today I'm financially educated!|rate=+24%
+GRANDMA|Financially educated?! You still owe the shopkeeper three packets of milk!|rate=+32%
+DEVIL|Ignore her, Pipi! Start selling a trading course. Call it "How I Made My First Million!"|rate=+22%
+PIPI|Brilliant! I'll charge $99 per student!|rate=+24%
+GRANDMA|First million?! You haven't even made your first hundred without borrowing from me!|rate=+32%
+PIPI|Grandma, you don't understand the forex business. You need multiple income streams!|rate=+24%
+GRANDMA|Multiple income streams?! The only stream in your life is the tears flowing from your eyes after every stop loss!|rate=+32%
+DEVIL|Pipi, don't listen to her. Fake it till you make it!|rate=+22%
+GRANDMA|Fake it?! This boy's trading account is fake, his profits are fake, and now his teaching certificate will be fake!|rate=+32%
+PIPI|Grandma, you're jealous of my success!|rate=+24%
+GRANDMA|Success?! The only thing you've successfully done is disappoint this family consistently!|rate=+32%
+PIPI|I'm going live tomorrow!|rate=+24%
+GRANDMA|Go live? First go and live with your uncle. I'm tired of sponsoring this financial disaster!|rate=+32%
