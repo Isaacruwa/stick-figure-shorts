@@ -1,0 +1,12 @@
+# WHO|text|options (pause= rate= pitch=)
+PIPI|Grandma! The broker just closed my trade!|rate=+24%
+GRANDMA|Even your broker has finally blocked you.|rate=+32%
+PIPI|I was so close to making $1,000!|rate=+24%
+DEVIL|Don't worry, Pipi! Deposit again. The next trade will recover everything!|rate=+22%
+GRANDMA|This devil is your real enemy. Even Satan is running a charity for broke people now!|rate=+32%
+PIPI|But Grandma, I followed my strategy!|rate=+24%
+GRANDMA|What strategy? You entered that trade like a chicken crossing a highway!|rate=+32%
+DEVIL|Pipi, don't listen! One more deposit!|rate=+22%
+GRANDMA|One more deposit?! At this point, your broker should put you on payroll!|rate=+32%
+PIPI|I'm quitting forex!|rate=+24%
+GRANDMA|Good. Finally, one profitable decision!|rate=+32%
