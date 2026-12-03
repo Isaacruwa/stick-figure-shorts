@@ -1,0 +1,10 @@
+# WHO|text|options (pause= rate= pitch=)
+PIPI|Grandma! I've found a forex strategy with a 100% win rate!|rate=+24%
+GRANDMA|And I've found a husband who doesn't snore. We both live in fantasy!|rate=+32%
+PIPI|I'm serious! A trader on TikTok says he never loses!|rate=+24%
+DEVIL|That's it, Pipi! Buy his VIP signals immediately!|rate=+22%
+GRANDMA|VIP?! This boy is financially disabled and wants a Very Important Poverty subscription!|rate=+32%
+PIPI|But what if it works?|rate=+24%
+GRANDMA|If someone had a 100% winning strategy, they wouldn't be begging you for $49 on TikTok!|rate=+32%
+PIPI|So I shouldn't buy it?|rate=+24%
+GRANDMA|Buy yourself some common sense first. At least that investment might pay returns!|rate=+32%
