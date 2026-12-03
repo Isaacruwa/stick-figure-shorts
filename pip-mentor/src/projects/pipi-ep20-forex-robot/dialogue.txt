@@ -1,0 +1,10 @@
+# WHO|text|options (pause= rate= pitch=)
+PIPI|Grandma! I've bought a trading robot. It trades automatically while I sleep!|rate=+24%
+GRANDMA|Wonderful! Even your trading has decided to work without you!|rate=+32%
+PIPI|It guarantees daily profits!|rate=+24%
+DEVIL|That's genius, Pipi! Put all your money into it!|rate=+22%
+GRANDMA|A robot making money for you? Even your washing machine works harder than you!|rate=+32%
+PIPI|Wait... Grandma! It just lost $200!|rate=+24%
+GRANDMA|Ha! Your robot has learned from its owner!|rate=+32%
+PIPI|I'm contacting the seller!|rate=+24%
+GRANDMA|Don't bother. Ask the robot for a refund. Maybe it has more intelligence than you!|rate=+32%
