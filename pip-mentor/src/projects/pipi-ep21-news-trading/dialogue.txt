@@ -1,0 +1,13 @@
+# WHO|text|options (pause= rate= pitch=)
+PIPI|Grandma! Big news! The market's about to explode!|rate=+24%
+GRANDMA|Pipi, it's three in the morning. The only thing exploding is my patience!|rate=+32%
+PIPI|It's the non-farm payroll! Every trader's awake!|rate=+24%
+GRANDMA|Non-farm? Even the farmers are asleep, Pipi. Only fools are awake at this hour!|rate=+32%
+DEVIL|News is free money, Pipi! Go all in before the announcement!|rate=+22%
+ANGEL|Pipi, news blows up the spreads. Wait for the dust to settle!|rate=+24%
+PIPI|Too late! Buy! Sell! Buy!|rate=+24%
+GRANDMA|Make up your mind! Even a coin flip has more commitment than you!|rate=+32%
+PIPI|It spiked! My stop loss got skipped!|rate=+24%
+GRANDMA|Of course! Even your stop loss saw you coming and jumped out the window!|rate=+32%
+PIPI|I lost $150 in one second!|rate=+24%
+GRANDMA|One second? Congratulations, that's the fastest you've ever finished anything!|rate=+32%
