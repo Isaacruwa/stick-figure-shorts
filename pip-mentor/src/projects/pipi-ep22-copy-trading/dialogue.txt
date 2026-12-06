@@ -1,0 +1,13 @@
+# WHO|text|options (pause= rate= pitch=)
+PIPI|Grandma! I discovered copy trading! I copy a pro and I get his profits!|rate=+24%
+GRANDMA|You copied your cousin's exam for three years and still failed. How do you fail at copying?!|rate=+32%
+PIPI|This trader has a Lamborghini, a yacht and a private jet!|rate=+24%
+GRANDMA|In his photos! Our neighbour also has a Lamborghini on his profile picture. He walks to church!|rate=+32%
+DEVIL|Copy him with everything, Pipi! Ten times the size!|rate=+22%
+ANGEL|Pipi, check his history and his risk first!|rate=+24%
+PIPI|He's up nine hundred percent this month!|rate=+24%
+GRANDMA|Nine hundred percent? That's not a trader, that's a magician. And you're the rabbit!|rate=+32%
+PIPI|Oh no! He just blew his account... and mine too!|rate=+24%
+GRANDMA|Congratulations! You finally copied something perfectly. The losses!|rate=+32%
+PIPI|But he has a million followers!|rate=+24%
+GRANDMA|So does every pyramid scheme, baby. Next time copy my cooking. You'd still burn it!|rate=+32%
