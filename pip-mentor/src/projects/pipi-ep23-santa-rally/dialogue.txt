@@ -1,0 +1,13 @@
+# WHO|text|options (pause= rate= pitch=)
+PIPI|Grandma! I wrote Santa a letter! This Christmas I want a Santa rally!|rate=+24%
+GRANDMA|Santa checks his list twice, Pipi. You failed both times!|rate=+32%
+PIPI|But December always goes up! It's called the Santa rally!|rate=+24%
+GRANDMA|The only thing that goes up in December is my electricity bill. And you're the reason!|rate=+32%
+DEVIL|Santa rally is free money, Pipi! Go ten times the size!|rate=+22%
+ANGEL|Pipi, holidays are thin. Spreads get wild and nothing makes sense!|rate=+24%
+PIPI|Too late! I bought everything! Ho ho ho!|rate=+24%
+GRANDMA|Ho ho ho? The only thing you deliver is bad news!|rate=+32%
+PIPI|The market just dumped! Santa forgot me!|rate=+24%
+GRANDMA|Santa didn't forget you. He saw your chart and sent the reindeer the other way!|rate=+32%
+PIPI|What do I do now?|rate=+24%
+GRANDMA|Write another letter. Ask Santa for a brain. Although even he can't do miracles!|rate=+32%
