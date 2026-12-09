@@ -1,0 +1,13 @@
+# WHO|text|options (pause= rate= pitch=)
+PIPI|Grandma! Bitcoin crashed because of quantum computers! Crypto is over!|rate=+24%
+GRANDMA|Quantum computers? Pipi, you can't even work the microwave!|rate=+32%
+PIPI|They can break the encryption! Everyone's panicking, so I'm panicking!|rate=+24%
+GRANDMA|Encryption? Your phone password is your own name. Even the hackers feel sorry for you!|rate=+32%
+DEVIL|It's the perfect dip! Buy now with ten times leverage!|rate=+22%
+ANGEL|Pipi, no quantum computer has broken Bitcoin. That's fear, not a hack. And leverage is how people lose everything!|rate=+24%
+PIPI|Too late! I used the rent money!|rate=+24%
+GRANDMA|Congratulations, you're Schrodinger's tenant. Both homeless and not, until the landlord opens the door!|rate=+32%
+PIPI|It bounced! I'm back!|rate=+24%
+GRANDMA|A bounce? Even a dead cat bounces, Pipi!|rate=+32%
+PIPI|So what do I do now?|rate=+24%
+GRANDMA|Learn what leverage means. Even a quantum computer can't calculate your stupidity!|rate=+32%
