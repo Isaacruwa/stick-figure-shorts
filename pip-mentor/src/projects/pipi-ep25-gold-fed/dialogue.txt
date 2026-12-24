@@ -1,0 +1,13 @@
+# WHO|text|options (pause= rate= pitch=)
+PIPI|Grandma! I bought gold! It's a safe haven, it can never go down!|rate=+24%
+GRANDMA|Never go down? That's what you said about your hairline, and look at that one lonely hair!|rate=+32%
+PIPI|But everybody buys gold when the world is scary!|rate=+24%
+GRANDMA|Gold is a rock people dig out of the ground, then pay to bury in a vault. And you still bought it at the top!|rate=+32%
+DEVIL|Gold is down two weeks, it's a discount! Buy ten times more with leverage!|rate=+22%
+ANGEL|Pipi, the Fed is hiking and the dollar is strong. Gold pays no interest, so don't catch a falling knife!|rate=+24%
+PIPI|But the PCE inflation report is coming! It will push gold back up!|rate=+24%
+GRANDMA|PCE? You still owe the shopkeeper three packets of milk, and now you're analyzing inflation?!|rate=+32%
+PIPI|Gold fell again! It's at a three week low!|rate=+24%
+GRANDMA|Of course! You're the only person who could lose money on a rock!|rate=+32%
+PIPI|But it's a safe haven!|rate=+24%
+GRANDMA|The only safe haven left is my couch, and it comes with rent!|rate=+32%
