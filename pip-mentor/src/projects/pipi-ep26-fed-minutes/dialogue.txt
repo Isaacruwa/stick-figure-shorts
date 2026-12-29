@@ -1,0 +1,13 @@
+# WHO|text|options (pause= rate= pitch=)
+PIPI|Grandma! Fed minutes! I just need a few minutes to get rich!|rate=+28%|pause=0.15
+GRANDMA|Minutes are meeting notes, potato! You're betting rent on somebody's homework!|rate=+36%|pause=0.4
+PIPI|But they'll show what the Fed does next!|rate=+28%|pause=0.15
+GRANDMA|That meeting was three weeks ago! Your news is older than my soup!|rate=+36%|pause=0.4
+DEVIL|Go in before they drop! Ten times bigger!|rate=+26%|pause=0.15
+ANGEL|Pipi, holiday markets are thin, and nobody knows which way price will jump.|rate=+28%|pause=0.2
+PIPI|I'll buy and sell. One has to win!|rate=+28%|pause=0.15
+GRANDMA|You paid the spread twice to fight yourself! Even your left hand wants a new owner!|rate=+36%|pause=0.4
+DEVIL|I can read those minutes!|rate=+26%|pause=0.15
+GRANDMA|You can't even read the room! Sit down.|rate=+36%|pause=0.5
+PIPI|Okay. I'll wait and watch.|rate=+28%|pause=0.25
+GRANDMA|Finally! Put that in your minutes: Grandma was right!|rate=+36%
