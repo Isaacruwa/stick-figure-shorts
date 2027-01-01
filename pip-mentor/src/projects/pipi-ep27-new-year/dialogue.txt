@@ -1,0 +1,13 @@
+# WHO|text|options (pause= rate= pitch=)
+PIPI|Happy New Year, Grandma! By December I'll be a millionaire!|rate=+28%|pause=0.15
+GRANDMA|Last December you couldn't afford wrapping paper, potato!|rate=+36%|pause=0.4
+PIPI|Easy plan. Ten percent, every single day!|rate=+28%|pause=0.15
+GRANDMA|Your longest winning streak is two days, and one was a Sunday!|rate=+36%|pause=0.4
+DEVIL|Why wait? Ten times bigger, rich by February!|rate=+26%|pause=0.15
+ANGEL|Pipi, no trader wins every day. Decide what you can afford to lose first.|rate=+28%|pause=0.2
+PIPI|Fine! I'm starting right now!|rate=+28%|pause=0.15
+GRANDMA|Markets are closed, genius! It's the one day you can't lose money!|rate=+36%|pause=0.4
+DEVIL|But crypto is open!|rate=+26%|pause=0.15
+GRANDMA|So is the door. Use it!|rate=+36%|pause=0.5
+PIPI|Okay. Small risk, and only good setups.|rate=+28%|pause=0.25
+GRANDMA|Finally! A resolution that might survive until Monday!|rate=+36%
